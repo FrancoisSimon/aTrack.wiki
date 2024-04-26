@@ -1,7 +1,7 @@
 Welcome to the aTrack wiki!
 
 # Installation
-To use the stand-alone version of aTrack, first download it at 
+To use the stand-alone version of aTrack, first download it at https://zenodo.org/records/11075336.
 Then, extract the compressed file to the location of your choice.
 
 # Input file format
