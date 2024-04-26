@@ -2,7 +2,7 @@ Welcome to the aTrack wiki!
 
 # Installation
 To use the stand-alone version of aTrack, first download it at https://zenodo.org/records/11075336.
-Then, extract the compressed file to the location of your choice.
+Then, extract the compressed file to the location of your choice. You can create a shortcut of the executable file aTrack.exe for easier ulterior use.
 
 # Input file format
 The data set to analyze needs to be in a csv format with rows that represent the peaks of the tracks and columns that must contain the following headers: ['POSITION_X', 'POSITION_Y', 'FRAME', 'TRACK_ID']. The columns 'POSITION_X' and 'POSITION_Y' must contain floats that represent the positions in the different dimensions of your track. 'FRAME' must contain floats or integers ordered with regard to the time points of the tracks. 'TRACK_ID' must contain integers that specify to which track the position belongs to. N/A values are not allowed.
