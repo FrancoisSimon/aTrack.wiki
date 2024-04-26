@@ -29,6 +29,8 @@ Analysis Types:
 
 Fit single tracks to a diffusion model with localization error. If memory issues occur, split your data set into multiple arrays and perform a fitting on each array separately.
 
+![image](https://github.com/FrancoisSimon/aTrack/assets/87198853/ee78cd29-8bc4-43df-aabc-88a3c7a68158)
+
 Arguments:
 - `Initial loaclization error` : Initial guess on the localization error (in the same unit as the length units given in the csv file).
 - `Initial diffusion length` : Initial guess on the diffusion length per step $d =\sqrt{2D\Delta t} with $D$ the diffusion coefficient and $\Delta t$ the frame time.
@@ -39,6 +41,8 @@ Arguments:
 # Fitting single tracks in confined motion
 
 Fit single tracks to a model with diffusion plus confinement while still considering localization error. If memory issues occur, split your data set into multiple arrays and perform a fitting on each array separately.
+
+![image](https://github.com/FrancoisSimon/aTrack/assets/87198853/eae5b894-04d9-405d-94c2-06dab2747847)
 
 Arguments:
 - `Initial loaclization error` : Initial guess on the localization error (in the same unit as the length units given in the csv file).
@@ -53,6 +57,8 @@ Arguments:
 
 Fit single tracks to a model with diffusion plus directed motion while still considering localization error. If memory issues occur, split your data set into multiple arrays and perform a fitting on each array separately.
 
+![image](https://github.com/FrancoisSimon/aTrack/assets/87198853/1fd04fd1-5d5d-463d-bc88-6f588ad6a5ee)
+
 Arguments:
 - `Initial loaclization error` : Initial guess on the localization error (in the same unit as the length units given in the csv file).
 - `Initial diffusion length` : Initial guess on the diffusion length per step $d =\sqrt{2D\Delta t} with $D$ the diffusion coefficient and $\Delta t$ the frame time.
@@ -63,6 +69,8 @@ Arguments:
 - `Save path` : name of the file to save the results of the analysis. The saved file will be a csv file with rows representing the individual tracks and columns `Log_likelihood`, `LocErr`, `d`, `q`, `l` and `mean_speed` for the associated log likelihood, localization error, diffusion length, change rate of the velocity, velocity (at the first time point of the track and mean velocity for the whole track respectively.
 
 # Fitting a population of tracks in multiple states
+
+Attention: this analysis is not working on the version 0.1. Use the version 0 to fit a population of tracks in multiple states https://zenodo.org/records/10994586.
 
 Fit models with multiple states and vary the number of states to determine which number of states is best suited to the data set and to retrieve the multi-state model parameters. More precisely, in a first fitting step, we estimate the parameters of individual tracks. We then cluster tracks with close parameters using a Gaussian mixture model to form `Maximal number of states` states whose parameters are the average of the parameters of their tracks. Then, multi-state fitting is performed on the full data set. the log likelihood is computed and stored and the state with the lowest impact on the likelihood is removed. The number of states is further reduced until the number of states of the model reaches the value `Minimal number of states`.
 
