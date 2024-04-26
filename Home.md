@@ -1,7 +1,7 @@
 Welcome to the aTrack wiki!
 
 # Installation
-To use the stand-alone version of aTrack, first download it at https://zenodo.org/records/11075336.
+To use the stand-alone version of aTrack, first download it at https://zenodo.org/records/11075336 (lastest version 0.1). Fittings on populations of tracks are currently not working on the version 0.1. If you aim to fit populations of tracks to a model with multiple states, use the version 0 https://zenodo.org/records/10994586 while the issue is being solved.
 Then, extract the compressed file to the location of your choice. You can create a shortcut of the executable file aTrack.exe for easier ulterior use.
 
 # Input file format
