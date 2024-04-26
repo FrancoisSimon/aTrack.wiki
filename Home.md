@@ -70,7 +70,7 @@ Arguments:
 
 # Fitting a population of tracks in multiple states
 
-Attention: this analysis is not working on the version 0.1. Use the version 0 to fit a population of tracks in multiple states https://zenodo.org/records/10994586.
+Attention: this analysis is currently not working on the version 0.1. Use the version 0 to fit a population of tracks in multiple states https://zenodo.org/records/10994586. This bug will be solved as soon as possible.
 
 Fit models with multiple states and vary the number of states to determine which number of states is best suited to the data set and to retrieve the multi-state model parameters. More precisely, in a first fitting step, we estimate the parameters of individual tracks. We then cluster tracks with close parameters using a Gaussian mixture model to form `Maximal number of states` states whose parameters are the average of the parameters of their tracks. Then, multi-state fitting is performed on the full data set. the log likelihood is computed and stored and the state with the lowest impact on the likelihood is removed. The number of states is further reduced until the number of states of the model reaches the value `Minimal number of states`.
 
