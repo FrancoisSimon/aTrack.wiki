@@ -12,6 +12,7 @@ The data set to analyze needs to be in a csv format with rows that represent the
 To use aTrack, double-click on the aTrack.exe file on the aTrack_GUI folder. 
 The following window will appear:
 ![image](https://github.com/FrancoisSimon/aTrack/assets/87198853/386fde88-489f-4d34-8fbf-c7b487d71b43)
+
 Click on Browse to select the csv file to analyze. 
 
 In the 'Analysis Type' menu, select the type of analyzis you wish to perform.
@@ -77,7 +78,6 @@ Fit models with multiple states and vary the number of states to determine which
 - `Minimal number of states` : Minimal number of states for which a model will be fitted.
 - `Maximal number of states` : Minimal number of states for which a model will be fitted.
 - `Number of tracks considered per batch` : number of tracks considered per batch. This value affects the speed of the method. A higher number allow for faster computation. If the number is too high it can decrease the speed due to memory issues.
-
 - `Save path` : name of the files to save the results of the analysis. One file will be saved for each model with a different number of states. The resulting csv files will contain the states (rows) and the parameters associated to each state: 'LocErr', 'd', 'q', 'l', 'type', 'fraction'. `state`: integer representing each state of the model. `LocErr`: localization error, `d`: diffusion length per step which relates to the diffusion coefficient $D$ and time step $\Delta t$ according to $D = \sqrt{2D\Delta t}$. `q`: evolution parameter which corresponds to the diffusion length of the potential well when the state is confined and which corresponds to the change per time step of the velocity when the state is directed (see `type` to know if the state is confined or directed). `l`: force of the anomalous diffusion parameter, in case of confinement it corresponds to the fraction of the distance between the particle and the center of the potential well crossed during 1 time step, in case of directed motion, it corresponds to the velocity of the directed motion (at the first time step of the tracks).  `type`: Either 'Conf' if the state represents confined motion or 'Dir' if the state represents directed motion. `fraction`: Fraction of the particles in this state. Another csv file containing the likelihoods of each model is saved.
 
 Initial parameters for the confined states and the directed states. See the sections `Fitting single tracks in directed motion` and `Fitting single tracks in confined motion` for more details about the directed and confined motion parameters.
