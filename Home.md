@@ -1,15 +1,15 @@
 Welcome to the aTrack wiki!
 
 # Installation
-To use the stand-alone version of aTrack, first download it at https://zenodo.org/records/11075336 (lastest version 0.1). Fittings on populations of tracks are currently not working on the version 0.1. If you aim to fit populations of tracks to a model with multiple states, use the version 0 https://zenodo.org/records/10994586 while the issue is being solved.
+To use the stand-alone version of aTrack, first download it at https:[//zenodo.org/records/11075336](https://zenodo.org/records/11087206).
 Then, extract the compressed file to the location of your choice. You can create a shortcut of the executable file aTrack.exe for easier ulterior use.
+To create a shortcut, select the aTrack.exe file, right click on it, and select `create a shortcut`. It will create a shortcut that you can move to any location.
 
 # Input file format
 The data set to analyze needs to be in a csv format with rows that represent the peaks of the tracks and columns that must contain the following headers: ['POSITION_X', 'POSITION_Y', 'FRAME', 'TRACK_ID']. The columns 'POSITION_X' and 'POSITION_Y' must contain floats that represent the positions in the different dimensions of your track. 'FRAME' must contain floats or integers ordered with regard to the time points of the tracks. 'TRACK_ID' must contain integers that specify to which track the position belongs to. N/A values are not allowed.
 
 # Getting started
-
-To use aTrack, double-click on the aTrack.exe file on the aTrack_GUI folder.
+To use aTrack, double-click on the aTrack.exe file on the aTrack_GUI folder. 
 The following window will appear:
 ![image](https://github.com/FrancoisSimon/aTrack/assets/87198853/386fde88-489f-4d34-8fbf-c7b487d71b43)
 Click on Browse to select the csv file to analyze. 
@@ -69,8 +69,6 @@ Arguments:
 - `Save path` : name of the file to save the results of the analysis. The saved file will be a csv file with rows representing the individual tracks and columns `Log_likelihood`, `LocErr`, `d`, `q`, `l` and `mean_speed` for the associated log likelihood, localization error, diffusion length, change rate of the velocity, velocity (at the first time point of the track and mean velocity for the whole track respectively.
 
 # Fitting a population of tracks in multiple states
-
-Attention: this analysis is currently not working on the version 0.1. Use the version 0 to fit a population of tracks in multiple states https://zenodo.org/records/10994586. This bug will be solved as soon as possible.
 
 Fit models with multiple states and vary the number of states to determine which number of states is best suited to the data set and to retrieve the multi-state model parameters. More precisely, in a first fitting step, we estimate the parameters of individual tracks. We then cluster tracks with close parameters using a Gaussian mixture model to form `Maximal number of states` states whose parameters are the average of the parameters of their tracks. Then, multi-state fitting is performed on the full data set. the log likelihood is computed and stored and the state with the lowest impact on the likelihood is removed. The number of states is further reduced until the number of states of the model reaches the value `Minimal number of states`.
 
